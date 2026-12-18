@@ -1,47 +1,47 @@
-[09:54:42] 
+[15:59:31] 
 ============================================================================================
-[09:54:42]   TOTAL CONFIGURED APPLICANTS: 4
-[09:54:42] ============================================================================================
-[09:54:42] #   | LOGIN / PASSPORT  | PASSWORD         | TYPE       | COUNTRY  | TOKEN STATUS     | STATUS    
-[09:54:42] --------------------------------------------------------------------------------------------
-[09:54:42] 1   | C00581897         | 6HY67UJU788      | document   | GNB      | Not cached       | PENDING   
-[09:54:42] 2   | C00303363         | 6LO0OLO0X1       | document   | GNB      | Not cached       | PENDING   
-[09:54:42] 3   | C00522628         | 5HU78IKI89       | document   | GNB      | Not cached       | PENDING   
-[09:54:42] 4   | C00393019         | NJKI89OLO94C2    | document   | GNB      | Not cached       | PENDING   
-[09:54:42] ============================================================================================
+[15:59:31]   TOTAL CONFIGURED APPLICANTS: 4
+[15:59:31] ============================================================================================
+[15:59:31] #   | LOGIN / PASSPORT  | PASSWORD         | TYPE       | COUNTRY  | TOKEN STATUS     | STATUS    
+[15:59:31] --------------------------------------------------------------------------------------------
+[15:59:31] 1   | C00581897         | 6HY67UJU788      | document   | GNB      | Not cached       | PENDING   
+[15:59:31] 2   | C00303363         | 6LO0OLO0X1       | document   | GNB      | Not cached       | PENDING   
+[15:59:31] 3   | C00522628         | 5HU78IKI89       | document   | GNB      | Not cached       | PENDING   
+[15:59:31] 4   | C00393019         | NJKI89OLO94C2    | document   | GNB      | Not cached       | PENDING   
+[15:59:31] ============================================================================================
 
-[09:54:42] === Starting Continuous Deep Slot Checking For 4 Application(s) (interval=5s) ===
-[09:54:42] residential proxy enabled: geo.g-w.info:10080 via local forwarder port 34739
-[09:54:52] Connecting to Bookitit (residential proxy & Turnstile solve)...
+[15:59:31] === Starting Continuous Deep Slot Checking For 4 Application(s) (interval=5s) ===
+[15:59:32] residential proxy enabled: geo.g-w.info:10080 via local forwarder port 38177
+[15:59:39] Connecting to Bookitit (residential proxy & Turnstile solve)...
 
 [CITA AUTO] Error: Message: unknown error: net::ERR_TUNNEL_CONNECTION_FAILED
-  (Session info: chrome=158.0.8127.88)
+  (Session info: chrome=159.0.8154.58)
 Stacktrace:
-#0 0x579b84e3a08a <unknown>
-#1 0x579b8462d935 <unknown>
-#2 0x579b84628fd2 <unknown>
-#3 0x579b8461d8e1 <unknown>
-#4 0x579b8461ed33 <unknown>
-#5 0x579b8461dc10 <unknown>
-#6 0x579b8461d73f <unknown>
-#7 0x579b8461d44e <unknown>
-#8 0x579b8461ba2c <unknown>
-#9 0x579b8461be70 <unknown>
-#10 0x579b846308e1 <unknown>
-#11 0x579b846abb8b <unknown>
-#12 0x579b846abae3 <unknown>
-#13 0x579b846ab3f1 <unknown>
-#14 0x579b84665c27 <unknown>
-#15 0x579b84664f3e <unknown>
-#16 0x579b84665a11 <unknown>
-#17 0x579b84dfba3c <unknown>
-#18 0x579b84dfa27b <unknown>
-#19 0x579b84de4f25 <unknown>
-#20 0x579b84dfaeaa <unknown>
-#21 0x579b84dcd3e9 <unknown>
-#22 0x579b84e23758 <unknown>
-#23 0x579b84e238f5 <unknown>
-#24 0x579b84e38922 <unknown>
-#25 0x7dcd712abdeb <unknown>
-#26 0x7dcd7133f4dc <unknown>
+#0 0x556c7cd8eeca <unknown>
+#1 0x556c7c594275 <unknown>
+#2 0x556c7c58fa12 <unknown>
+#3 0x556c7c5840d1 <unknown>
+#4 0x556c7c585533 <unknown>
+#5 0x556c7c584400 <unknown>
+#6 0x556c7c583f2f <unknown>
+#7 0x556c7c583c3e <unknown>
+#8 0x556c7c5821db <unknown>
+#9 0x556c7c582620 <unknown>
+#10 0x556c7c5972f1 <unknown>
+#11 0x556c7c6122db <unknown>
+#12 0x556c7c612233 <unknown>
+#13 0x556c7c611a49 <unknown>
+#14 0x556c7c5cd617 <unknown>
+#15 0x556c7c5cc92f <unknown>
+#16 0x556c7c5cd401 <unknown>
+#17 0x556c7cd4928c <unknown>
+#18 0x556c7cd5140b <unknown>
+#19 0x556c7cd3a5e5 <unknown>
+#20 0x556c7cd5203e <unknown>
+#21 0x556c7cd22389 <unknown>
+#22 0x556c7cd795a8 <unknown>
+#23 0x556c7cd79749 <unknown>
+#24 0x556c7cd8d562 <unknown>
+#25 0x7fe4098abf2b <unknown>
+#26 0x7fe40993f65c <unknown>
 
